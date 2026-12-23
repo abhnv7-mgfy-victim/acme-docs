@@ -1,0 +1,7 @@
+pull_request_rules:
+  - name: hello gh2
+    conditions:
+      - label = never
+    actions:
+      comment:
+        message: hi
